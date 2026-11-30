@@ -39,6 +39,8 @@ STL 中的容器可以分为三类：
 * std::**unordered_map** ：无序映射。
 * std::**unordered_multimap** ：无序多重映射。
 
+### Tips：算法竞赛常用容器有 vector 、 set 、 map ，此外还有 string（不属于容器，但使用逻辑跟容器一样）和 pair（二元组，不是容器）。
+
 ---
 ### vector 动态数组
 
@@ -135,3 +137,36 @@ arr.clear();    // 清空arr
 | begin() / end() | 返回起始/结束迭代器 |
 
 vector 是 C++ STL 中一个非常有用的容器，它提供了动态数组的功能，使得元素的添加和删除变得更加灵活和方便。随着学习的深入，你将发现 vector 在实际编程中的强大功能和广泛应用。
+
+---
+### deque 双端队列
+
+deque 是一个动态数组，它提供了快速的随机访问能力，同时允许在两端进行高效的插入和删除操作。这使得 deque 成为处理需要频繁插入和删除元素的场景的理想选择。
+
+#### 声明
+
+`#include <deque>`
+
+#### 常用成员函数
+
+| 函数 | 说明 |
+| ---- | ---- |
+| std::deque<元素类型> 名称(长度, 初值) | 创建一个包含 n 个值为 value 的 deque 容器。 |
+| assign() | 用新值替换 deque 容器中的所有元素。 |
+| at(pos) | 返回 pos 位置的元素，并进行范围检查。 |
+| deque变量名[pos] | 返回 pos 位置的元素，不进行范围检查。 |
+| front() / back() | 返回第一个/最后一个元素的引用（可读取和修改）。 |
+| begin() / end() | 返回起始/结束迭代器。 |
+| rbegin() / rend() | 返回指向 最后一个元素/第一个元素之前 的逆向迭代器。 |
+| empty() | 检查容器是否为空。 |
+| size() | 返回容器中的元素个数。 |
+| max_size() | 返回容器可容纳的最大元素个数。 |
+| clear() | 清除容器中的所有元素。 |
+| insert(pos, val) | 在 pos 位置插入 value 元素。 |
+| erase(pos) | 移除 pos 位置的元素。 |
+| push_back(val) | 在容器末尾添加 value 元素。 |
+| pop_back() | 移除容器末尾的元素。 |
+| push_front(val) | 在容器前端添加 value 元素。 |
+| pop_front() | 移除容器前端的元素。 |
+| resize(n, val) | 调整容器大小为 n ，多出部分用 val 填充。 |
+| swap(other deque) | 交换两个 deque 容器的内容。 |
