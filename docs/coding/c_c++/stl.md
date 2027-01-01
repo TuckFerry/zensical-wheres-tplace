@@ -39,7 +39,7 @@ STL 中的容器可以分为三类：
 * std::**unordered_map** ：无序映射。
 * std::**unordered_multimap** ：无序多重映射。
 
-### Tips：算法竞赛常用容器有 vector 、 set 、 map ，此外还有 string（不属于容器，但使用逻辑跟容器一样）和 pair（二元组，不是容器）。
+***Tips：算法竞赛常用容器有 vector 、 set 、 map ，此外还有 string（不属于容器，但使用逻辑跟容器一样）和 pair（二元组，不是容器）。***
 
 ---
 ### vector 动态数组

@@ -77,6 +77,14 @@ categories_name = "分类"
 categories_allowed = ["校园", "音游"]
 authors = false
 
+[project.plugins.privacy]  #外部链接在新标签页打开
+links = true
+links_attr_map = {target = "_blank"}
+assets_exclude = [
+  "unpkg.com/mermaid*",
+  'player.vimeo.com/*',
+]
+
 # [project.theme.icon]  #使用自带图标作为logo
 # logo = "lucide/smile"
 
